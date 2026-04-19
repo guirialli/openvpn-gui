@@ -1,0 +1,23 @@
+{
+  "name": "openvpn-gui",
+  "version": "1.0.0",
+  "description": "OpenVPN GUI for Linux",
+  "main": "./out/main/index.js",
+  "author": "Guilherme",
+  "license": "MIT",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@electron-toolkit/tsconfig": "^1.0.1",
+    "@electron-toolkit/utils": "^3.0.0",
+    "@types/node": "^20.11.16",
+    "electron": "^28.2.1",
+    "electron-vite": "^2.0.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.12"
+  }
+}
